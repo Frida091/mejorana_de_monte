@@ -39,7 +39,7 @@ svg{display:block}
   box-shadow:4px 0 14px rgba(47,74,50,.06);
 }
 .placa{width:100%;height:auto;margin-bottom:14px}
-.menu-toggle{display:none}
+.sidebar .menu-toggle{display:none}
 .menu{list-style:none;display:flex;flex-direction:column;gap:4px}
 .menu a{
   display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:999px;
@@ -187,11 +187,12 @@ ol.pasos li::before{
 /* ===== RESPONSIVE ===== */
 @media (max-width:860px){
   .sidebar{position:sticky;top:0;width:100%;bottom:auto;border-right:none;border-bottom:1px dotted var(--beige);padding:10px 14px;overflow:visible}
-  .placa{max-width:260px;margin:0 auto 8px}
-  .menu-toggle{display:flex;width:100%;justify-content:center}
+  .placa{display:none}
+  .sidebar .menu-toggle{display:flex;width:100%;justify-content:center}
   .menu{display:none;margin-top:10px;max-height:60vh;overflow-y:auto}
   .menu.abierto{display:flex}
   main{margin-left:0}
+  section{scroll-margin-top:80px}
   .hero{min-height:auto}
   .hero-grid{grid-template-columns:1fr;padding-top:150px;padding-bottom:70px}
   .hero-ilustracion{order:-1}
@@ -485,7 +486,7 @@ ol.pasos li::before{
 <!-- ============ 8. RECETA ============ -->
 <section id="receta">
   <div class="receta-caja reveal">
-    <div class="cinta">RECETA TRADICIONAL</div>
+    <div class="cinta">PREPARACIÓN SUGERIDA</div>
     <h2 class="titulo-sec"><svg aria-label="Icono de taza de infusión"><use href="#i-taza"/></svg>Receta: infusión para malestares digestivos</h2>
 
     <h3>Ingredientes</h3>
@@ -514,6 +515,7 @@ ol.pasos li::before{
         <li>1 taza (250 ml) después de cada alimento principal.</li>
         <li>Máximo 3 tazas al día.</li>
         <li>No exceder 7 días seguidos; si el malestar persiste, acudir al médico.</li>
+        <li>Cantidades orientativas: no provienen de estudios clínicos.</li>
       </ul>
     </div>
 
